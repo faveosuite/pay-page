@@ -10,6 +10,8 @@
  */
 $baseUrl = "http://localhost/pay-page";
 
+// $baseUrl = "https://www.faveohelpdesk.com/pay";
+
 /**
  * Google recaptcha v2 site key for client side integration
  * NOTE: it has to be changed if domain changes

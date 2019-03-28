@@ -82,46 +82,24 @@ require_once('razorpay/config.php');
 							</div>
 							<div class="header-column">
 								<div class="header-row">
-									<div class="header-search hidden-xs">
-
-									</div>
-
-								</div>
-								<div class="header-row">
 									<div class="header-nav">
+
 										<button class="btn header-btn-collapse-nav" data-toggle="collapse" data-target=".header-nav-main">
 											<i class="fa fa-bars"></i>
 										</button>
+
 										<div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
 											<nav>
 												<ul class="nav nav-pills" id="mainNav">
 
-													<li>
-														<a href="https://www.faveohelpdesk.com/pricing/">
-															Pricing
-														</a>
-														</li>
+													<li><a href="https://www.faveohelpdesk.com/pricing/">Pricing</a></li>
 
+													<li><a href="https://www.billing.faveohelpdesk.com/contact-us">Contact Us</a></li>
 
-															<li>
-														<a href="https://www.billing.faveohelpdesk.com/contact-us">
-															Contact Us
-														</a>
-														</li>
-
-													<li >
-														<a  href="https://www.billing.faveohelpdesk.com/auth/login">
-															Login
-														</a>
-
-
-													</li>
-												</ul>			</div>
-															</li>
-														</ul>
-													</li>
+													<li><a  href="https://www.billing.faveohelpdesk.com/auth/login">Login</a></li>
 												</ul>
 											</nav>
+										 </div>
 										</div>
 									</div>
 								</div>
@@ -512,13 +490,9 @@ require_once('razorpay/config.php');
 													<div class="row">
 
 												    <div id="not-razor">
-														<div class="robot-verification"></div>
-
-														<div class="g-recaptcha"
-															data-sitekey=<?php echo $captchaSiteKey;?>
-															style="margin-left:14px">
-														</div>
-														<br/>
+															<div class="robot-verification"></div>
+															<div class="g-recaptcha" data-sitekey=<?php echo $captchaSiteKey;?> style="margin-left:14px"></div>
+															<br/>
 
 														<div class="form-group">
 
@@ -530,9 +504,7 @@ require_once('razorpay/config.php');
 													</div>
 													</div>
 												</form>
-                                                 <!-- <form action="view.php" id="checkout-selection" method="POST" >
 
-                                                 </form> -->
                         <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
 
 											</div>
@@ -581,7 +553,7 @@ require_once('razorpay/config.php');
 							<div id="tweet" class="twitter">
 							    <i class="fa fa-twitter"></i>
 							    <?php
-							  	    $TweetPHP = new TweetPHP(array(
+                                    $TweetPHP = new TweetPHP(array(
                         'consumer_key'        => '1BcWlYMQsiQqgBB4ZEw6eLvcy',
                          'consumer_secret'     => 's9vG72rqVn01Z4243aJTFNfcyuRX0MczOBbuc6l39krrAuLWRr',
                         'access_token'        => '997384398-WteL6dkEXZsmAcaNXJjzfC7pHT3KBffWzqQjInJl',
@@ -665,57 +637,41 @@ require_once('razorpay/config.php');
 		<!-- Theme Initialization Files -->
 		<script src="js/theme.init.js"></script>
 
-		<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
-		<script>
-			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-			(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-			m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
 
-			ga('create', 'UA-12345678-1', 'auto');
-			ga('send', 'pageview');
-		</script>
-		 -->
+	  <script>
+		  $('#payment-gateway').on('change',function(){
+		  	   if($(this).val()=='Razorpay'){
+		  	       $('.paypal').val('Proceed');
+		  	   }
+		  	   else{
+		  	       $('.paypal').val('Pay Now');
 
+		  	   }
+		  	});
 
-	        <script>
-	        $('#payment-gateway').on('change',function(){
-	        	   if($(this).val()=='Razorpay'){
-	        	       $('.paypal').val('Proceed');
-	        	   }
-	        	   else{
-	        	       $('.paypal').val('Pay Now');
+      $("#frmSignIn").submit(function(e){
+          var input = $("#frmSignIn :input[name='g-recaptcha-response']");
 
-	        	   }
-	        	});
+					// append this value in the request
+					var captchaValue = input.val();
 
-	            $("#frmSignIn").submit(function(e){
-	                var input = $("#frmSignIn :input[name='g-recaptcha-response']");
-									var captchaValue = input.val();
-									// this value has to be send with the request
-									if(input.val() == null || input.val()==""){
-											$('.robot-verification').empty();
-	                    $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
-	                    e.preventDefault();
-	                }
-	                else{
-	                    $('.robot-verification').empty();
-	                }
-                    var choice = $('input[type="submit"]').val();
-                      console.log(choice);
-                        if (choice=='Proceed')
-                        {
-                            $('#frmSignIn').attr('action', 'pay.php?checkout=manual');
-                            return true;
-                        }
-                        else
-                        {
-                            $('#frmSignIn').attr('action', 'submit/index.php');
-                            return true;
-                        }
+					if(input.val() == null || input.val()==""){
+							$('.robot-verification').empty();
+              $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
+              e.preventDefault();
+          }
+          else {
+              $('.robot-verification').empty();
+          }
 
-	            });
-    </script>
+          var choice = $('input[type="submit"]').val();
+          if (choice=='Proceed'){
+              $('#frmSignIn').attr('action', 'pay.php?checkout=manual');
+              return true;
+          }
+
+    });
+	</script>
 
 	</body>
 </html>

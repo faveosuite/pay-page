@@ -1,9 +1,9 @@
 <?php
 require_once('includes/tweet-php-master/TweetPHP.php');
-if (!isset($_POST['submit'])) 
+if (!isset($_POST['submit']))
 {
-    $order_id= generateRandomString();        
-	$amount=$_POST['amount'];            
+  $order_id= generateRandomString();
+	$amount=$_POST['amount'];
 	$currency=$_POST['currency'];
 	$billing_name=$_POST['billing_name'];
 	$billing_address=$_POST['billing_address'];
@@ -20,13 +20,13 @@ if (!isset($_POST['submit']))
 	$delivery_zip=$_POST['billing_zip'];
 	$delivery_country=$_POST['billing_country'];
 	$billing_company=$_POST['billing_company'];
-	$delivery_tel=$_POST['billing_tel'];	
+	$delivery_tel=$_POST['billing_tel'];
 	$productinfo="Faveo Helpdesk";
 	$message=$_POST['description'];
 	$gateway="Razorpay";
 	$service_provider1 = "payu_paisa";
-	
-	// send email	
+
+	// send email
 
 // $email_to = "support@ladybirdweb.com";
 $email_to  ="support@ladybirdweb.com";
@@ -79,9 +79,9 @@ function generateRandomString($length = 10) {
 
 		<!-- Basic -->
 		<meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">	
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-		<title>Faveo | Online Payment</title>	
+		<title>Faveo | Online Payment</title>
 
 		<meta name="keywords" content="Faveo Helpdesk Online Payment" />
 		<meta name="description" content="Make payment to Ladybird Web Solution via this link">
@@ -114,7 +114,7 @@ function generateRandomString($length = 10) {
 		<link rel="stylesheet" href="css/demo-construction.css">
 
 		<!-- Skin CSS -->
-		 <link rel="stylesheet" href="css/skin-construction.css"> 
+		 <link rel="stylesheet" href="css/skin-construction.css">
         <link rel="stylesheet" href="css/skins/default.css">
 
 
@@ -123,7 +123,7 @@ function generateRandomString($length = 10) {
 
 		<!-- Head Libs -->
 		<script src="vendor/modernizr/modernizr.min.js"></script>
-		
+
 		<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
     <style>
@@ -137,9 +137,9 @@ function generateRandomString($length = 10) {
 }
     </style>
 	</head>
-    
+
     <header id="header" data-plugin-options='{"stickyEnabled": true, "stickyEnableOnBoxed": true, "stickyEnableOnMobile": true, "stickyStartAt": 57, "stickySetTop": "-57px", "stickyChangeLogo": true}'>
-				
+
 
 
 
@@ -156,9 +156,9 @@ function generateRandomString($length = 10) {
 							<div class="header-column">
 								<div class="header-row">
 									<div class="header-search hidden-xs">
-										
+
 									</div>
-									
+
 								</div>
 								<div class="header-row">
 									<div class="header-nav">
@@ -168,26 +168,26 @@ function generateRandomString($length = 10) {
 										<div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
 											<nav>
 												<ul class="nav nav-pills" id="mainNav">
-                                                
+
 													<li>
 														<a href="https://billing.faveohelpdesk.com/home">
 															Pricing
 														</a>
 														</li>
-															
-															
+
+
 															<li>
 														<a href="https://billing/faveohelpdesk.com/contact-us">
 															Contact Us
 														</a>
 														</li>
-													
+
 													<li >
 														<a  href="https://billing/faveohelpdesk.com/auth/login">
 															Login
 														</a>
-													
-													
+
+
 													</li>
 												</ul>			</div>
 															</li>
@@ -222,30 +222,30 @@ function generateRandomString($length = 10) {
                     </div>
                 </div>
             </section>
-            
+
           <div class="featured-boxes">
                             <div class="col-sm-8 col-md-8 col-lg-8 col-md-offset-2 ">
-                                
+
                                     <div class="featured-box featured-box-primary align-left mt-xlg" >
                                         <div class="box-content">
                                                 <h4 class="heading-primary text-uppercase mb-md">Pay for Faveo products & services here</h4>
                                                 <h4 class="heading-primary mb-md">Razorpay
                                                 <img class="img-responsive pull-right" src="images/accepted_c22e0.png">
                                                 </h4>
-                                                 
+
                                                 <form>
-                                                   
+
                                                     <div class="row">
                                                         <div class="form-group">
                                                             <div class="col-md-12">
-                                                                <label>Cardholder Name</label> <a style="color:red;">*</a> 
+                                                                <label>Cardholder Name</label> <a style="color:red;">*</a>
                                                                 <input type="text"  name="name" value="<?php echo ucwords($name)?>" class="form-control input-lg" readonly>
 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    
-                                                    
+
+
                                                     	<div class="row">
 														<div class="form-group">
 															<div class="col-md-6">
@@ -262,13 +262,13 @@ function generateRandomString($length = 10) {
                                                      <div class="row">
                                                         <div class="form-group">
                                                             <div class="col-md-12">
-                                                                <label>Address</label> 
+                                                                <label>Address</label>
                                                                 <textarea id="billing_address" name="billing_address" class="form-control" rows="3"  data-plugin-textarea-autosize readonly><?php echo ucwords($address)?></textarea>
 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    
+
                                                      <div class="row">
 														<div class="form-group">
 															<div class="col-md-4">
@@ -288,7 +288,7 @@ function generateRandomString($length = 10) {
 															</div>
 														</div>
 													</div>
-													
+
 													        <div class="row">
 														<div class="form-group">
 															<div class="col-md-6">
@@ -299,23 +299,23 @@ function generateRandomString($length = 10) {
 															<div class="col-md-6">
 																<label>Country</label> <a style="color:red;">*</a>
                                                            <input type="text" id="billing_country" name="billing_country" value="<?php echo $delivery_country?>" class="form-control input-lg" disabled>
-			
+
 															</div>
 														</div>
 													</div>
-                                                     
-                                                     	 
-															
+
+
+
                                                       <div class="row">
                                                         <div class="form-group">
                                                             <div class="col-md-12">
-                                                                <label>Message</label> 
+                                                                <label>Message</label>
                                                                 <textarea id="description" name="description" class="form-control" rows="3"  data-plugin-textarea-autosize readonly><?php echo ucwords($message)?></textarea>
 
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    
+
                                                     <div class="row">
                                                         <div class="form-group">
                                                             <div class="col-md-6">
@@ -323,7 +323,7 @@ function generateRandomString($length = 10) {
 
                                                                 <input type="text" id="amount" name="amount" value="<?php echo $amount?>"  class="form-control input-lg" readonly="">
                                                             </div>
-                                                       
+
                                                             <div class="col-md-6">
                                                             <label>Currency</label> <a style="color:red;">*</a>
 
@@ -331,28 +331,28 @@ function generateRandomString($length = 10) {
                                                             </div>
                                                         </div>
                                                     </div>
-                                                      
+
                                                      <!--  <input type="radio" name="checkout" value="automatic">Pay With RazorPay -->
                                                      <br><br>
                                    <!-- <button id="rzp-button1" class="pull-right btn-pmry" >Pay with Razorpay</button> -->
                                     <!-- <input type="submit" id="rzp-button1" class="pull-right btn-pmry" value="Submit"> -->
                                     <div class="form-group">
-                                       
+
                                                             <div class="col-md-12" id="not-razor">
                                                             <input type="submit" name="submit" value="Pay Now" id="rzp-button1" class="btn btn-primary pull-right mb-xl" data-loading-text="Loading...">
-                                                                                 
+
                                                             	<span style="color:red;">*&nbsp Razorpay transactions will be initiated in INR  and not in USD</span>
-                                                        
-                       
+
+
                                                         </div>
-                                                        
-                                                    
+
+
                                                     </form>
 
-                       
 
 
-                                         
+
+
 
                                     </div>
                                 </div>
@@ -368,13 +368,13 @@ function generateRandomString($length = 10) {
 							<div class="newsletter">
 								<h4>Newsletter</h4>
 								<p>Keep up on our always evolving product features and technology. Enter your e-mail and subscribe to our newsletter.</p>
-			
+
 								<div class="alert alert-success hidden" id="newsletterSuccess">
 									<strong>Success!</strong> You've been added to our email list.
 								</div>
-			
+
 								<div class="alert alert-danger hidden" id="newsletterError"></div>
-			
+
 								<form id="newsletterForm" action="php/newsletter-subscribe.php" method="POST">
 									<div class="input-group">
 										<input class="form-control" placeholder="Email Address" name="newsletterEmail" id="newsletterEmail" type="text">
@@ -401,8 +401,8 @@ function generateRandomString($length = 10) {
                             ));
                             echo $TweetPHP->get_tweet_list();
                            ?>
-                               
-                            
+
+
 							</div>
 							</article>
 							</p>
@@ -439,11 +439,11 @@ function generateRandomString($length = 10) {
 				<div class="footer-copyright">
 					<div class="container">
 						<div class="row">
-							
+
 							<div class="col-md-7">
 								<p>Copyright © 2016. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a href="http://www.ladybirdweb.com" target="_blank"><img src="images/ladybird.png" alt="Ladybird" /></a></p>
 							</div>
-							
+
 						</div>
 					</div>
 				</div>
@@ -477,7 +477,7 @@ options.modal = {
     ondismiss: function() {
         console.log("This code runs when the popup is closed");
     },
-    // Boolean indicating whether pressing escape key 
+    // Boolean indicating whether pressing escape key
     // should close the checkout form. (default: true)
     escape: true,
     // Boolean indicating whether clicking translucent blank

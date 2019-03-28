@@ -2,9 +2,14 @@
 
 require('razorpay/config.php');
 require('razorpay/razorpay-php/Razorpay.php');
+require('helpers.php');
+
 session_start();
 
-// Create the Razorpay Order
+// check if recaptcha is valid or not. If not redirect to home
+if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
+  redirectToHome();
+}
 
 use Razorpay\Api\Api;
 
@@ -15,9 +20,9 @@ $api = new Api($keyId, $keySecret);
 // Docs: https://docs.razorpay.com/docs/orders
 //
  $displayCurrency= $_POST['currency'];
-  $merchant_orderid= generateMerchantRandomString();  
+  $merchant_orderid= generateMerchantRandomString();
   function generateMerchantRandomString($length = 10) {
-     
+
     $characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
     $charactersLength = strlen($characters);
     $randomString = '';
@@ -31,10 +36,10 @@ if ($displayCurrency == 'INR'){
 $orderData = [
     'receipt'         => 3456,
     'amount'          => $_POST['amount']*100, // 2000 rupees in paise
-   
+
     'currency'        => 'INR',
     'payment_capture' => 0 // auto capture
-     
+
 ];
 }
 else
@@ -49,7 +54,7 @@ else
 
     'currency'        => 'INR',
     'payment_capture' => 0 // auto capture
-     
+
 ];
 }
 
@@ -99,7 +104,7 @@ if ($displayCurrency !== 'INR')
 {
     $data['display_currency']  = 'USD';
     $data['display_amount']    = $_POST['amount'];
-    
+
 }
 
 $json = json_encode($data);
