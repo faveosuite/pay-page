@@ -1,36 +1,31 @@
 <?php
 
-/**
- * Plugin Name: Razorpay payment plugin
- * Plugin URI:
- * Description:
- * File Description:
- * Author: Ladybird Web Solution Pvt Ltd
- * Author URI: https://www.ladybirdweb.com
- * Version: 1.0
- * Copyright 2016 Ladybird Web Solution
- * @package  CCAvenue & Paypal payment plugin
- * License: Regular License
- * License URI:
+/*
+ This is the configuration file in which will be used for storing environment variables
  */
 
-/** Redirection URL */
-$redirect_url = "https://www.faveohelpdesk.com/pay/response/";
+/**
+ * this can be changed if this code is getting executed on some another domain
+ * @var string
+ */
+$baseUrl = "http://localhost/pay-page";
 
-/** Cancel URL */
-$cancel_url = "https://www.faveohelpdesk.com/pay/response/";
+/**
+ * Google recaptcha v2 site key for client side integration
+ * NOTE: it has to be changed if domain changes
+ * @var string
+ */
+$captchaSiteKey = "6LfdhpoUAAAAALYrECJ6YqPC6WA7YTr2XvwtB8Gm";
 
-/** Action URL from Chekout page */
-$action_url = "https://www.faveohelpdesk.com/pay/submit";
-
-
-/** Language */
-$language = "en";
+/**
+ * Google recaptcha v2 secret key for server side integration.
+ * NOTE: it has to be changed if domain changes
+ * @var string
+ */
+$captchaSecretKey = "6LfdhpoUAAAAANt5sqAd-Kk1vlDtb0sdVtELXCAo";
 
 /* Razorpay Payment gateway Live API Key */
-
 // $keyId = 'rzp_live_BheQSJXMJNTCfm';
-
 // $keySecret = '5ErddOrKx5x2byOPl7XguVSO';
 
 /* Razorpay Payment gateway Test API Key */

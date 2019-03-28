@@ -1,5 +1,6 @@
 <?php
 require_once('includes/tweet-php-master/TweetPHP.php');
+require_once('razorpay/config.php');
 ?>
 <!DOCTYPE html>
 <html>
@@ -96,7 +97,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 												<ul class="nav nav-pills" id="mainNav">
 
 													<li>
-														<a href="https://www.billing.faveohelpdesk.com/home">
+														<a href="https://www.faveohelpdesk.com/pricing/">
 															Pricing
 														</a>
 														</li>
@@ -135,22 +136,13 @@ require_once('includes/tweet-php-master/TweetPHP.php');
                 <div class="container">
                     <div class="row">
                         <div class="col-md-12">
-                            <ul class="breadcrumb">
-                                <li><a href="#">Home</a>
-                                </li>
-                                <li class="active">Payment</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-md-12">
                             <h1 style="color:black;">Online Payment</h1>
                         </div>
                     </div>
                 </div>
             </section>
 
-				<div class="container">
+						<div class="container">
 
                             <div class="row">
                             	<div class="featured-boxes">
@@ -511,16 +503,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 															</div>
 																<div class="col-md-4">
 															<label>Payment gateway</label> <a style="color:red;">*</a>
-
 																<input class="form-control input-lg mb-md" id="payment-gateway" value="Razorpay" name="gateway" disabled>
-
-													<!--<option value="Razorpay">Razorpay</option>-->
-													<!--<option value="CCAvenue">CCAvenue</option>-->
-													<!--<option value="PayPal">PayPal</option>-->
-
-													<!--<option value="PayuMoney">Payu Money</option>-->
-
-												<!--</select>-->
 															</div>
 														</div>
 													</div>
@@ -528,9 +511,15 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 
 													<div class="row">
 
-													    <div id="not-razor">
+												    <div id="not-razor">
 														<div class="robot-verification"></div>
-														<div class="g-recaptcha" data-sitekey="6LfaLjQUAAAAAIiiihF5q8DC41FH28m5IMo1VNwa" style="margin-left:14px"></div><br>
+
+														<div class="g-recaptcha"
+															data-sitekey=<?php echo $captchaSiteKey;?>
+															style="margin-left:14px">
+														</div>
+														<br/>
+
 														<div class="form-group">
 
 															<div class="col-md-12">
@@ -539,14 +528,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 														</div>
 
 													</div>
-
-
-
-
 													</div>
-
-
-
 												</form>
                                                  <!-- <form action="view.php" id="checkout-selection" method="POST" >
 
@@ -708,15 +690,17 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 	        	});
 
 	            $("#frmSignIn").submit(function(e){
-	                // var input = $("#frmSignIn :input[name='g-recaptcha-response']");
-	                // if(input.val() == null || input.val()==""){
-	                //     $('.robot-verification').empty()
-	                //     $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
-	                //     e.preventDefault();
-	                // }
-	                // else{
-	                //     $('.robot-verification').empty()
-	                // }
+	                var input = $("#frmSignIn :input[name='g-recaptcha-response']");
+									var captchaValue = input.val();
+									// this value has to be send with the request
+									if(input.val() == null || input.val()==""){
+											$('.robot-verification').empty();
+	                    $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
+	                    e.preventDefault();
+	                }
+	                else{
+	                    $('.robot-verification').empty();
+	                }
                     var choice = $('input[type="submit"]').val();
                       console.log(choice);
                         if (choice=='Proceed')
