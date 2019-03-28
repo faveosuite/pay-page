@@ -1,11 +1,11 @@
 <?php
 require_once('includes/tweet-php-master/TweetPHP.php');
+require_once('helpers.php');
 require_once('razorpay/config.php');
 
 // if this page is opened directly, it should redirect to home page
 if(!$_POST['razorpay_payment_id']){
-	header("Location: ". $baseUrl );
-	die();
+	redirectToHome();
 }
 
 ?>
@@ -225,7 +225,7 @@ if (empty($_POST['razorpay_payment_id']) === false)
 								?>
 
 
-                            <p> <a href="http://www.faveohelpdesk.com/pay"> Go Back</a></p>
+                            <p> <a href=<?php echo $baseUrl; ?> > Go Back</a></p>
                              </div>
 
                           			<footer id="footer">
