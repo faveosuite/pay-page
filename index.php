@@ -202,7 +202,7 @@ require_once('helpers.php');
 																 <?php
 																 	$listOfCountries = getCountries();
 																	foreach ($listOfCountries as $country) {
-																		echo "<option value=\'$country\'>$country</option>";
+																		echo "<option value='$country'>$country</option>";
 																	}
 																	?>
 																</select>
