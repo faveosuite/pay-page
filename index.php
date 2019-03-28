@@ -7,9 +7,9 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 
 		<!-- Basic -->
 		<meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">	
-        
-		<title>Faveo | Online Payment</title>	
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+		<title>Faveo | Online Payment</title>
 
 		<meta name="keywords" content="Faveo Helpdesk Online Payment" />
 		<meta name="description" content="Make payment to Ladybird Web Solution via this link">
@@ -42,7 +42,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 		<link rel="stylesheet" href="css/demo-construction.css">
 
 		<!-- Skin CSS -->
-		 <link rel="stylesheet" href="css/skin-construction.css"> 
+		 <link rel="stylesheet" href="css/skin-construction.css">
         <link rel="stylesheet" href="css/skins/default.css">
 
 
@@ -51,7 +51,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 
 		<!-- Head Libs -->
 		<script src="vendor/modernizr/modernizr.min.js"></script>
-		
+
 		<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
     <style>
@@ -82,9 +82,9 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 							<div class="header-column">
 								<div class="header-row">
 									<div class="header-search hidden-xs">
-										
+
 									</div>
-									
+
 								</div>
 								<div class="header-row">
 									<div class="header-nav">
@@ -94,26 +94,26 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 										<div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
 											<nav>
 												<ul class="nav nav-pills" id="mainNav">
-                                                
+
 													<li>
 														<a href="https://www.billing.faveohelpdesk.com/home">
 															Pricing
 														</a>
 														</li>
-															
-															
+
+
 															<li>
 														<a href="https://www.billing.faveohelpdesk.com/contact-us">
 															Contact Us
 														</a>
 														</li>
-													
+
 													<li >
 														<a  href="https://www.billing.faveohelpdesk.com/auth/login">
 															Login
 														</a>
-													
-													
+
+
 													</li>
 												</ul>			</div>
 															</li>
@@ -151,16 +151,16 @@ require_once('includes/tweet-php-master/TweetPHP.php');
             </section>
 
 				<div class="container">
-                       
+
                             <div class="row">
                             	<div class="featured-boxes">
                                  <div class="col-sm-8 col-md-8 col-lg-8 col-md-offset-2">
-                                
+
                                     <div class="featured-box featured-box-primary align-left mt-xlg">
                                         <div class="box-content">
 												<h4 class="heading-primary text-uppercase mb-md">Pay for Faveo products & services here
 												 <img class="img-responsive pull-right" src="images/accepted_c22e0.png"></h4>
-											   
+
 												<form action="" id="frmSignIn" method="POST">
 													<div class="row">
 														<div class="form-group">
@@ -183,7 +183,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 															</div>
 														</div>
 													</div>
-													
+
                                                     <div class="row">
 														<div class="form-group">
 															<div class="col-md-12">
@@ -195,7 +195,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 													</div>
 
 
-												
+
 
                                                     <div class="row">
 														<div class="form-group">
@@ -216,7 +216,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 															</div>
 														</div>
 													</div>
-                                                   
+
                                                     <div class="row">
 														<div class="form-group">
 															<div class="col-md-6">
@@ -228,7 +228,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 																<label>Country</label> <a style="color:red;">*</a>
 
 															 <select class="form-control input-lg mb-md" id="billing_country" name="billing_country" >
-	
+
 
 <option value="Afganistan">Afghanistan</option>
 <option value="Albania">Albania</option>
@@ -482,7 +482,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 															</div>
 														</div>
 													</div>
-                                                    
+
                                                    <div class="row">
 														<div class="form-group">
 															<div class="col-md-12">
@@ -492,7 +492,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 															</div>
 														</div>
 													</div>
-													
+
                                                     <div class="row">
 														<div class="form-group">
 															<div class="col-md-4">
@@ -506,83 +506,83 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 																<select class="form-control input-lg mb-md" id="currency" name="currency">
 													<option value="INR">INR</option>
 													<option value="USD">USD</option>
-													
+
 												</select>
 															</div>
 																<div class="col-md-4">
 															<label>Payment gateway</label> <a style="color:red;">*</a>
 
 																<input class="form-control input-lg mb-md" id="payment-gateway" value="Razorpay" name="gateway" disabled>
-															    
+
 													<!--<option value="Razorpay">Razorpay</option>-->
 													<!--<option value="CCAvenue">CCAvenue</option>-->
 													<!--<option value="PayPal">PayPal</option>-->
-													
+
 													<!--<option value="PayuMoney">Payu Money</option>-->
-													
+
 												<!--</select>-->
 															</div>
 														</div>
 													</div>
-                                                    
-                                                    
+
+
 													<div class="row">
-													   
+
 													    <div id="not-razor">
 														<div class="robot-verification"></div>
 														<div class="g-recaptcha" data-sitekey="6LfaLjQUAAAAAIiiihF5q8DC41FH28m5IMo1VNwa" style="margin-left:14px"></div><br>
 														<div class="form-group">
-														   
+
 															<div class="col-md-12">
 															<input type="submit" id="submit" value="Proceed" class="btn btn-primary pull-right mb-xl paypal" data-loading-text="Loading...">
 															<span style="color:red;">*&nbsp Razorpay transactions will be initiated in INR  and not in USD</span>
 														</div>
-														
+
 													</div>
-													 
-													
-												
-													
+
+
+
+
 													</div>
-                                                   
-                                                    
-                                                    
+
+
+
 												</form>
                                                  <!-- <form action="view.php" id="checkout-selection" method="POST" >
-                                                 	
+
                                                  </form> -->
                         <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-   
+
 											</div>
 										</div>
 									</div>
 									</div>
-								
+
                               </div>
-							
+
 
 							</div>
-						
-					
+
+
 
 				</div>
 
-			
+
 			<footer id="footer">
 				<div class="container">
 					<div class="row">
-						
+
 						<div class="col-md-3">
 							<div class="newsletter">
 								<h4>Newsletter</h4>
 								<p>Keep up on our always evolving product features and technology. Enter your e-mail and subscribe to our newsletter.</p>
-			
+
 								<div class="alert alert-success hidden" id="newsletterSuccess">
 									<strong>Success!</strong> You've been added to our email list.
 								</div>
-			
+
 								<div class="alert alert-danger hidden" id="newsletterError"></div>
-			
+
 								<form id="newsletterForm" action="php/newsletter-subscribe.php" method="POST">
 									<div class="input-group">
 										<input class="form-control" placeholder="Email Address" name="newsletterEmail" id="newsletterEmail" type="text">
@@ -595,7 +595,7 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 						</div>
 							<div class="col-md-3">
 							<h4>Latest Tweets</h4>
-							
+
 							<div id="tweet" class="twitter">
 							    <i class="fa fa-twitter"></i>
 							    <?php
@@ -608,11 +608,11 @@ require_once('includes/tweet-php-master/TweetPHP.php');
                             ));
                             echo $TweetPHP->get_tweet_list();
                            ?>
-                            
-                           
-								
+
+
+
 							</div>
-								
+
 						</div>
 						<div class="col-md-4">
 							<div class="contact-details">
@@ -646,11 +646,11 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 				<div class="footer-copyright">
 					<div class="container">
 						<div class="row">
-							
+
 							<div class="col-md-7">
 								<p>Copyright © 2019. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a href="https://www.ladybirdweb.com" target="_blank"><img src="images/ladybird.png" alt="Ladybird" /></a></p>
 							</div>
-							
+
 						</div>
 					</div>
 				</div>
@@ -673,13 +673,13 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 		<script src="vendor/owl.carousel/owl.carousel.min.js"></script>
 		<script src="vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
 		<script src="vendor/vide/vide.min.js"></script>
-		
+
 		<!-- Theme Base, Components and Settings -->
 		<script src="js/theme.js"></script>
-		
+
 		<!-- Theme Custom -->
 		<script src="js/custom.js"></script>
-		
+
 		<!-- Theme Initialization Files -->
 		<script src="js/theme.init.js"></script>
 
@@ -689,13 +689,13 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 			(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
 			m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
 			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-		
+
 			ga('create', 'UA-12345678-1', 'auto');
 			ga('send', 'pageview');
 		</script>
 		 -->
 
-        
+
 	        <script>
 	        $('#payment-gateway').on('change',function(){
 	        	   if($(this).val()=='Razorpay'){
@@ -706,32 +706,32 @@ require_once('includes/tweet-php-master/TweetPHP.php');
 
 	        	   }
 	        	});
-	        	
+
 	            $("#frmSignIn").submit(function(e){
-	                var input = $("#frmSignIn :input[name='g-recaptcha-response']"); 
-	                if(input.val() == null || input.val()==""){
-	                    $('.robot-verification').empty()
-	                    $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
-	                    e.preventDefault();
-	                }
-	                else{
-	                    $('.robot-verification').empty()
-	                }
+	                // var input = $("#frmSignIn :input[name='g-recaptcha-response']");
+	                // if(input.val() == null || input.val()==""){
+	                //     $('.robot-verification').empty()
+	                //     $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
+	                //     e.preventDefault();
+	                // }
+	                // else{
+	                //     $('.robot-verification').empty()
+	                // }
                     var choice = $('input[type="submit"]').val();
                       console.log(choice);
-                        if (choice=='Proceed') 
+                        if (choice=='Proceed')
                         {
                             $('#frmSignIn').attr('action', 'pay.php?checkout=manual');
                             return true;
-                        } 
-                        else 
+                        }
+                        else
                         {
                             $('#frmSignIn').attr('action', 'submit/index.php');
                             return true;
                         }
-	                
+
 	            });
     </script>
-    
+
 	</body>
 </html>

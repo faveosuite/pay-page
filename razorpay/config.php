@@ -2,16 +2,16 @@
 
 /**
  * Plugin Name: Razorpay payment plugin
- * Plugin URI: 
- * Description:  
- * File Description: 
+ * Plugin URI:
+ * Description:
+ * File Description:
  * Author: Ladybird Web Solution Pvt Ltd
  * Author URI: https://www.ladybirdweb.com
  * Version: 1.0
  * Copyright 2016 Ladybird Web Solution
  * @package  CCAvenue & Paypal payment plugin
  * License: Regular License
- * License URI: 
+ * License URI:
  */
 
 /** Redirection URL */
@@ -29,15 +29,15 @@ $language = "en";
 
 /* Razorpay Payment gateway Live API Key */
 
-$keyId = 'rzp_live_BheQSJXMJNTCfm';
+// $keyId = 'rzp_live_BheQSJXMJNTCfm';
 
-$keySecret = '5ErddOrKx5x2byOPl7XguVSO';
+// $keySecret = '5ErddOrKx5x2byOPl7XguVSO';
 
 /* Razorpay Payment gateway Test API Key */
 
-//$keyId = 'rzp_test_smpCLxN6RfoHuo';
+$keyId = 'rzp_test_smpCLxN6RfoHuo';
 
-//$keySecret = 'EsOfGLnR9Nk6FOxyhh3ITzFk';
+$keySecret = 'EsOfGLnR9Nk6FOxyhh3ITzFk';
 
 //Display Currency
 $displayCurrency = 'INR';
@@ -45,7 +45,7 @@ if ($displayCurrency !== 'INR')
 {
     $data['display_currency']  = 'USD';
     $data['display_amount']    = $_POST['amount'];
-    
+
 }
 
 
@@ -55,7 +55,3 @@ if ($displayCurrency !== 'INR')
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 ?>
-
-
-
-
