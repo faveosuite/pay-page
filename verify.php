@@ -1,14 +1,14 @@
 <?php
-require_once('tweet-php-master/TweetPHP.php');
+require_once('includes/tweet-php-master/TweetPHP.php');
 ?>
 <html>
 	<head>
 
 		<!-- Basic -->
 		<meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">	
-        
-		<title>Faveo | Online Payment</title>	
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+		<title>Faveo | Online Payment</title>
 
 		<meta name="keywords" content="Faveo Helpdesk Online Payment" />
 		<meta name="description" content="Make payment to Ladybird Web Solution via this link">
@@ -41,7 +41,7 @@ require_once('tweet-php-master/TweetPHP.php');
 		<link rel="stylesheet" href="css/demo-construction.css">
 
 		<!-- Skin CSS -->
-		 <link rel="stylesheet" href="css/skin-construction.css"> 
+		 <link rel="stylesheet" href="css/skin-construction.css">
         <link rel="stylesheet" href="css/skins/default.css">
 
 
@@ -50,7 +50,7 @@ require_once('tweet-php-master/TweetPHP.php');
 
 		<!-- Head Libs -->
 		<script src="vendor/modernizr/modernizr.min.js"></script>
-		
+
 		<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
     <style>
@@ -64,7 +64,7 @@ require_once('tweet-php-master/TweetPHP.php');
 }
     </style>
 	</head>
-    
+
         <header id="header" data-plugin-options='{"stickyEnabled": true, "stickyEnableOnBoxed": true, "stickyEnableOnMobile": true, "stickyStartAt": 57, "stickySetTop": "-57px", "stickyChangeLogo": true}'>
 				<div class="header-body">
 					<div class="header-container container">
@@ -72,16 +72,16 @@ require_once('tweet-php-master/TweetPHP.php');
 							<div class="header-column">
 								<div class="header-logo">
 									<a href="index.html">
-										<img alt="Porto" width="111" height="54" data-sticky-width="82" data-sticky-height="40" data-sticky-top="33" src="img/faveo1.png">
+										<img alt="Logo" width="111" height="54" data-sticky-width="82" data-sticky-height="40" data-sticky-top="33" src="images/faveo1.png">
 									</a>
 								</div>
 							</div>
 							<div class="header-column">
 								<div class="header-row">
 									<div class="header-search hidden-xs">
-										
+
 									</div>
-									
+
 								</div>
 								<div class="header-row">
 									<div class="header-nav">
@@ -91,26 +91,26 @@ require_once('tweet-php-master/TweetPHP.php');
 										<div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1 collapse">
 											<nav>
 												<ul class="nav nav-pills" id="mainNav">
-                                                
+
 													<li>
 														<a href="https://billing.faveohelpdesk.com/home">
 															Pricing
 														</a>
 														</li>
-															
-															
+
+
 															<li>
 														<a href="https://billing.faveohelpdesk.com/contact-us">
 															Contact Us
 														</a>
 														</li>
-													
+
 													<li >
 													<a  href="https://billing.faveohelpdesk.com/auth/login">
 															Login
 														</a>
-													
-													
+
+
 													</li>
 												</ul>			</div>
 															</li>
@@ -145,14 +145,14 @@ require_once('tweet-php-master/TweetPHP.php');
                     </div>
                 </div>
             </section>
-    
+
 
 <?php
-require('config.php');
+require('razorpay/config.php');
 
 session_start();
 
-require('razorpay-php/Razorpay.php');
+require('razorpay/razorpay-php/Razorpay.php');
 use Razorpay\Api\Api;
 use Razorpay\Api\Errors\SignatureVerificationError;
 
@@ -191,50 +191,50 @@ if (empty($_POST['razorpay_payment_id']) === false)
 								if($success === true)
                             	{
                             	    $_SESSION['email_data']['message'] .= "<b>Transaction Status:</b> Success<br/>";
-                            	    mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);  
+                            	    mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);
                             	    mail($_SESSION['email_data']['email_support'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);  ?>}
                             	    <div class="container">
                             	<?php
                             	echo "<h3> Thank you for your order. Your card has been charged and your transaction is successful. We will be processing your order soon.</h3>
                             		 <h4>Payment ID: {$_POST['razorpay_payment_id']}</h4>";
-                            		
+
                             	}
-                            	
+
                             	else if($success === false)
                             	{
                             	    $_SESSION['email_data']['message'] .= "<b>Transaction Status:</b> Aborted<br/>";
-                            	    mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);  
+                            	    mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);
                             		echo "<h3> Your transaction has been Aborted</h3>";
-                            	
+
                             	}
-                            
+
                             	else
                             	{
                             		echo "<h3>Security Error. Illegal access detected";
-                            	
+
                             	}
-								
+
 								?>
-                                
-									
+
+
                             <p> <a href="http://www.faveohelpdesk.com/pay"> Go Back</a></p>
                              </div>
-                            
+
                           			<footer id="footer">
 				<div class="container">
 					<div class="row">
-						
+
 						<div class="col-md-3">
 							<div class="newsletter">
 								<h4>Newsletter</h4>
 								<p>Keep up on our always evolving product features and technology. Enter your e-mail and subscribe to our newsletter.</p>
-			
+
 								<div class="alert alert-success hidden" id="newsletterSuccess">
 									<strong>Success!</strong> You've been added to our email list.
 								</div>
-			
+
 								<div class="alert alert-danger hidden" id="newsletterError"></div>
-			
+
 								<form id="newsletterForm" action="php/newsletter-subscribe.php" method="POST">
 									<div class="input-group">
 										<input class="form-control" placeholder="Email Address" name="newsletterEmail" id="newsletterEmail" type="text">
@@ -247,7 +247,7 @@ if (empty($_POST['razorpay_payment_id']) === false)
 						</div>
 						<div class="col-md-3">
 							<h4>Latest Tweets</h4>
-							
+
 							<div id="tweet" class="twitter">
 							    <i class="fa fa-twitter"></i>
 							    <?php
@@ -260,11 +260,11 @@ if (empty($_POST['razorpay_payment_id']) === false)
                             ));
                             echo $TweetPHP->get_tweet_list();
                            ?>
-                            
-                           
-								
+
+
+
 							</div>
-								
+
 						</div>
 						<div class="col-md-4">
 							<div class="contact-details">
@@ -289,23 +289,22 @@ if (empty($_POST['razorpay_payment_id']) === false)
 							</ul>
 						</div>
 						 <div class="col-md-2">
-                        <a href="https://secure.comodo.com/ttb_searcher/trustlogo?v_querytype=W&v_shortname=CL1&v_search=https://www.faveohelpdesk.com/&x=6&y=5"><img class="img-responsive" alt="SiteLock" title="SiteLock" src="https://www.faveohelpdesk.com/wp-content/uploads/2017/07/comodo_secure_seal_113x59_transp.png" /></a>
+                        <a href="https://secure.comodo.com/ttb_searcher/trustlogo?v_querytype=W&v_shortname=CL1&v_search=https://www.faveohelpdesk.com/&x=6&y=5"><img class="img-responsive" alt="SiteLock" title="SiteLock" src="images/comodo_secure_seal_113x59_transp.png" /></a>
                         <br/>
-                        <a href="https://monitor203.sucuri.net/m/verify/?r=ce48118f19b0feaecb9d46ac593fd041b2a8e31e15"><img class="img-responsive" alt="SiteLock" title="SiteLock" src="https://www.faveohelpdesk.com/wp-content/uploads/2017/07/index.gif" /></a>
+                        <a href="https://monitor203.sucuri.net/m/verify/?r=ce48118f19b0feaecb9d46ac593fd041b2a8e31e15"><img class="img-responsive" alt="SiteLock" title="SiteLock" src="images/index.gif" /></a>
                         </div>
 					</div>
 				</div>
 				<div class="footer-copyright">
 					<div class="container">
 						<div class="row">
-							
+
 							<div class="col-md-7">
-								<p>Copyright © 2018. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a href="https://www.ladybirdweb.com" target="_blank"><img src="img/Ladybird1.png" alt="Ladybird" /></a></p>
+								<p>Copyright © 2018. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a href="https://www.ladybirdweb.com" target="_blank"><img src="images/ladybird.png" alt="Ladybird" /></a></p>
 							</div>
-							
+
 						</div>
 					</div>
 				</div>
 			</footer>
 			</div>
-							
