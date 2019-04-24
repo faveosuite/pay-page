@@ -8,10 +8,10 @@
  * this can be changed if this code is getting executed on some another domain
  * @var string
  */
-$baseUrl = "https://www.faveohelpdesk.com/pay";
+// $baseUrl = "https://www.faveohelpdesk.com/pay";
 
 //  for local environment
-// $baseUrl = "http://localhost/pay-page";
+$baseUrl = "http://localhost/phpProjectsLadybird/pay-page/";
 
 /**
  * Google recaptcha v2 site key for client side integration

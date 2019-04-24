@@ -2,7 +2,7 @@
 require_once('includes/tweet-php-master/TweetPHP.php');
 if (!isset($_POST['submit']))
 {
-  $order_id= generateRandomString();
+ $order_id= generateRandomString();
 	$amount=$_POST['amount'];
 	$currency=$_POST['currency'];
 	$billing_name=$_POST['billing_name'];
@@ -11,7 +11,7 @@ if (!isset($_POST['submit']))
 	$billing_state=$_POST['billing_state'];
 	$billing_zip=$_POST['billing_zip'];
 	$billing_country=$_POST['billing_country'];
-	$billing_tel=$_POST['billing_tel'];
+	$billing_tel=$_POST['phone'];
 	$billing_email=$_POST['billing_email'];
 	$delivery_name=$_POST['billing_name'];
 	$delivery_address=$_POST['billing_address'];
@@ -20,7 +20,7 @@ if (!isset($_POST['submit']))
 	$delivery_zip=$_POST['billing_zip'];
 	$delivery_country=$_POST['billing_country'];
 	$billing_company=$_POST['billing_company'];
-	$delivery_tel=$_POST['billing_tel'];
+	$delivery_tel=$_POST['phone'];
 	$productinfo="Faveo Helpdesk";
 	$message=$_POST['description'];
 	$gateway="Razorpay";
@@ -62,7 +62,7 @@ $_SESSION['email_data'] = array(
     $currency=$_POST['currency'];
     $message=$_POST['description'];
     $email=$_POST['billing_email'];
-    $phone=$_POST['billing_tel'];
+    $phone=$_POST['phone'];
 
 }
 // die($fname);
