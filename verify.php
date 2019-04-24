@@ -2,10 +2,11 @@
 require_once('includes/tweet-php-master/TweetPHP.php');
 require_once('helpers.php');
 require_once('razorpay/config.php');
-
+session_start();
 // if this page is opened directly, it should redirect to home page
 if(!$_POST['razorpay_payment_id']){
-	redirectToHome();
+	 header("Location: ". $baseUrl);
+ 	 die();
 }
 
 ?>
@@ -158,7 +159,7 @@ if(!$_POST['razorpay_payment_id']){
 <?php
 require('razorpay/config.php');
 
-session_start();
+
 
 require('razorpay/razorpay-php/Razorpay.php');
 use Razorpay\Api\Api;

@@ -7,9 +7,9 @@ require('helpers.php');
 session_start();
 
 // check if recaptcha is valid or not. If not redirect to home
-if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
-  redirectToHome();
-}
+// if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
+//   redirectToHome();
+// }
 
 use Razorpay\Api\Api;
 
@@ -68,13 +68,12 @@ if (isset($_GET['checkout']) and in_array($_GET['checkout'], [ 'manual'], true))
 {
     $checkout = $_GET['checkout'];
 }
-
 $data = [
     "key"               => $keyId,
     "name"              => 'Faveo & Ladybird Pay',
     "currency"          => 'INR',
     "prefill"=> [
-        "contact"=> $_POST['billing_tel'],
+        "contact"=> $_POST['phone'],
         "email"=> $_POST['billing_email'],
     ],
     "description"       => $_POST['description'],
