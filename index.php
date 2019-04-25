@@ -86,9 +86,8 @@ require_once('helpers.php');
   color:black;
 }
 
-.bootstrap-select > .dropdown-toggle.bs-placeholder, .bootstrap-select > .dropdown-toggle.bs-placeholder:hover, .bootstrap-select > .dropdown-toggle.bs-placeholder:focus, .bootstrap-select > .dropdown-toggle.bs-placeholder:active {
+.bootstrap-select > .dropdown-toggle.bs-placeholder, .bootstrap-select > .dropdown-toggle.bs-placeholder:hover, .bootstrap-select >.bootstrap-select > .dropdown-toggle.bs-placeholder:active {
     height:inherit;
-    margin-top:;
 }
 .bootstrap-select > .dropdown-toggle {
     height:inherit;
@@ -267,10 +266,12 @@ require_once('helpers.php');
 
                                                                 <input type="digits" id="amount" name="amount" value="" class="form-control input-lg" required>
                                                             </div>
-                                                                <div class="col-md-4">
+
+                                                            <div class="col-md-4">
                                                             <label>Currency</label> <a style="color:red;">*</a>
-                                                            <div class="bfh-selectbox bfh-currencies" data-currency="INR" data-flags="true" >
-</div>
+                                                            <div class="bfh-selectbox bfh-currencies" data-currency="INR" data-flags="true" required>
+                                                                </div>
+                                                                <span id="currency"></span>
  <!-- <div class="currency-flag currency-flag-usd"></div> -->
                                              <!--   <select class="form-control input-lg mb-md" id="currency" name="currency">
                                                     <option class="currency-flag currency-flag-inr" value="INR">INR</option>
@@ -289,9 +290,9 @@ require_once('helpers.php');
                                                     <div class="row">
 
                                                     <div id="not-razor">
-                                                           <!--  <div class="robot-verification"></div>
+                                                            <div class="robot-verification"></div>
                                                             <div class="g-recaptcha" data-sitekey=<?php echo $captchaSiteKey;?> style="margin-left:14px"></div>
-                                                            <br/> -->
+                                                            <br/>
 
                                                         <div class="form-group">
 
@@ -507,19 +508,20 @@ require_once('helpers.php');
             })
 
       $("#frmSignIn").submit(function(e){
-          // var input = $("#frmSignIn :input[name='g-recaptcha-response']");
+    
+          var input = $("#frmSignIn :input[name='g-recaptcha-response']");
 
-          //           // append this value in the request
-          //           var captchaValue = input.val();
+                    // append this value in the request
+                    var captchaValue = input.val();
 
-          //           if(input.val() == null || input.val()==""){
-          //                   $('.robot-verification').empty();
-          //     $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
-          //     e.preventDefault();
-          // }
-          // else {
-          //     $('.robot-verification').empty();
-          // }
+                    if(input.val() == null || input.val()==""){
+                            $('.robot-verification').empty();
+              $('.robot-verification').append("<p style='color:red'>Robot verification failed, please try again.</p>")
+              e.preventDefault();
+          }
+          else {
+              $('.robot-verification').empty();
+          }
 
           var choice = $('input[type="submit"]').val();
           if (choice=='Proceed'){

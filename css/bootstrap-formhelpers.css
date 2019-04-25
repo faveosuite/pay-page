@@ -1753,9 +1753,7 @@
 }
 
 .bfh-selectbox .bfh-selectbox-toggle .selectbox-caret {
-  float: right;
-  margin-top: 14px;
-  margin-right: -16px;
+  margin-top: 5px;
   margin-left: -10px;
 }
 
@@ -1808,22 +1806,31 @@
 
 .bfh-selectbox .bfh-selectbox-options ul li > a {
   display: table-cell;
+  float: left;
   width: 100%;
-  min-height: 26px;
+  min-height: 0px;
   padding: 0px 20px;
   overflow-x: hidden;
   clear: both;
   font-weight: normal;
   line-height: 2.428571429;
   color: #333333;
+  text-decoration: none;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .bfh-selectbox .bfh-selectbox-options ul li > a:hover,
-.bfh-selectbox .bfh-selectbox-options ul li > a:focus {
+.bfh-selectbox .bfh-selectbox-options ul li > a:focus
+.bfh-selectbox .bfh-selectbox-options ul li > a:active {
   color: #262626;
   text-decoration: none;
+  background-color: #f5f5f5;
+}
+
+.bfh-selectbox .bfh-selectbox-options ul > li:hover,
+.bfh-selectbox .bfh-selectbox-options ul > li:focus {
+ text-decoration: none;
   background-color: #f5f5f5;
 }
 
