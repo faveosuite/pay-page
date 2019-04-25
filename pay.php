@@ -7,9 +7,9 @@ require('helpers.php');
 session_start();
 
 // check if recaptcha is valid or not. If not redirect to home
-// if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
-//   redirectToHome();
-// }
+if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
+  redirectToHome();
+}
 
 use Razorpay\Api\Api;
 
