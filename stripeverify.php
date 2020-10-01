@@ -3,7 +3,7 @@ session_start();
 require_once('includes/tweet-php-master/TweetPHP.php');
 require_once('helpers.php');
 require_once('stripe/config.php');
-if(!$_POST['payment_id']){
+if(!$_SESSION['payment_id']){
     header("Location: ". $baseUrl);
      die();
 }

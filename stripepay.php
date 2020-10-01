@@ -4,9 +4,9 @@ require('stripe/config.php');
 require('helpers.php');
 
 // check if recaptcha is valid or not. If not redirect to home
-if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
-  redirectToHome();
-}
+// if(!isset($_POST['g-recaptcha-response']) || !isReCaptchaValid($_POST['g-recaptcha-response'])){
+//   redirectToHome();
+// }
 
 $displayCurrency= $_POST['currency'];
 $merchant_orderid= generateRandomString();
@@ -19,7 +19,7 @@ if (isset($_GET['checkout']) and in_array($_GET['checkout'], [ 'stripemanual'], 
 }
 
 $data = [
-    "key"               => $keyId,
+    "key"               => $publishKey,
     "name"              => 'Faveo & Ladybird Pay',
     "currency"          => $_POST['currency'],
     "prefill"=> [

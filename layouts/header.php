@@ -29,7 +29,7 @@
                                     <ul class="nav nav-pills" id="mainNav">
 
                                         <li>
-                                            <a href="https://billing.faveohelpdesk.com/home">
+                                            <a href="https://faveohelpdesk.com/pricing-india">
                                                 Pricing
                                             </a>
                                         </li>
@@ -42,7 +42,7 @@
                                         </li>
 
                                         <li>
-                                            <a href="https://billing.faveohelpdesk.com/auth/login">
+                                            <a href="https://billing.faveohelpdesk.com/login">
                                                 Login
                                             </a>
 

@@ -41,17 +41,17 @@ $captchaSecretKey = "6LfTJwoTAAAAAHF0gIT6RU9hhGTgTc5N2zcTh95q";
 
 /* stripe Payment gateway Test API Key */
 
-$keyId = 'pk_test_51HUn21GBMHcJiOvUYOpZfch5L3FNdI0lsw6qpiGIVqDHnsMx1npQHbJk8jJifRzp1Gic7CCS6B7yBcKRWgTsreqt00CcYyaWSa';
+$publishKey = 'pk_test_51HUn21GBMHcJiOvUYOpZfch5L3FNdI0lsw6qpiGIVqDHnsMx1npQHbJk8jJifRzp1Gic7CCS6B7yBcKRWgTsreqt00CcYyaWSa';
 
-$keySecret = 'sk_test_51HUn21GBMHcJiOvUqEZcQshZH1a8ZMKyV9AEuPAQotJoMMe2KyiVHUXZI4bMbRBJuJfZ7YvHpyQKZDVf6ELwDV3V0014C4oTF7';
+$secretKey = 'sk_test_51HUn21GBMHcJiOvUqEZcQshZH1a8ZMKyV9AEuPAQotJoMMe2KyiVHUXZI4bMbRBJuJfZ7YvHpyQKZDVf6ELwDV3V0014C4oTF7';
 
-\Stripe\Stripe::setApiKey($keySecret);
+\Stripe\Stripe::setApiKey($secretKey);
 
 /**
  * Processing charge settings for stripe
  */
-$processingChargeUSD = 4.3; // processing charge when payment will be done in USD
-$processingChargeINR = 3; // processing charge when payment will be done in INR
+$processingChargeUSD = 5; // processing charge when payment will be done in USD
+$processingChargeINR = 1; // processing charge when payment will be done in INR
 
 //Display Currency
 $displayCurrency = 'INR';

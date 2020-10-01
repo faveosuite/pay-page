@@ -13,7 +13,10 @@ $('#stripe-btn').on('click', function () {
 
 $('.bfh-currencies').on('mouseup', function(e) {
     
-    payPage.detectCurrencyType(e.target.dataset.option);
+    if($('#payment-gateway').val() === 'Stripe')
+    {
+        payPage.detectCurrencyType(e.target.dataset.option);
+    }
 });
 
 var payPage = {
@@ -35,11 +38,11 @@ var payPage = {
     },
 
     chargeExtraOnINR : function() {
-        $('.razorpay-hint').text('* Stripe will charge extra 3% while processing your payment in INR');
+        $('.razorpay-hint').text('* Stripe will charge extra 1% while processing your payment in INR');
     },
 
     chargeExtraOnUSD : function() {
-        $('.razorpay-hint').text('*  Stripe will charge extra 4.3% while processing your payment in USD');
+        $('.razorpay-hint').text('*  Stripe will charge extra 5% while processing your payment in USD');
     },
 
     detectCurrencyType : function(currency) {

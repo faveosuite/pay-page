@@ -45,6 +45,7 @@ if(isset($_POST['stripeToken']))
   if($charge && $charge->status == 'succeeded')
   {
     $_SESSION['success'] = true;
+    $_SESSION['payment_id'] = $charge->id;
     header("Location: stripeverify.php");
   }
 }
