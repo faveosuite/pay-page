@@ -308,10 +308,10 @@ require_once('helpers.php');
                                         <div class="row">
 
                                             <div id="not-razor">
-                                                <div class="robot-verification"></div>
+                                                <!-- <div class="robot-verification"></div>
                                                 <div class="g-recaptcha" data-sitekey=<?php echo $captchaSiteKey;?>
                                                     style="margin-left:14px"></div>
-                                                <br />
+                                                <br /> -->
 
                                                 <div class="form-group">
 
