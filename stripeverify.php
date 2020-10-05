@@ -86,9 +86,14 @@ if(!$_SESSION['payment_id']){
 	$headers .= "From: Faveo Helpdesk <".$_SESSION['email_data']['email_from'] . ">\r\n";
 	if(isset($_SESSION['success']) && $_SESSION['success'] === true)
 	{
-		$_SESSION['email_data']['message'] .= "<b>Transaction Status:</b> Success<br/>";
-		mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);
-		mail($_SESSION['email_data']['email_support'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);  ?>
+        $_SESSION['email_data']['message'] .= "<b>Transaction Status:</b> Success<br/>";
+        try {
+            mail($_SESSION['email_data']['email_to'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);
+            mail($_SESSION['email_data']['email_support'], $_SESSION['email_data']['email_subject'], $_SESSION['email_data']['message'], $headers);
+        }catch(Exception $e){
+            // echo "Unable to send message.".$e->getMessage();
+        }
+  ?>
     <div class="container">
         <?php
             echo "<h3> Thank you for your order. Your card has been charged and your transaction is successful. We will be processing your order soon.</h3>
@@ -114,4 +119,4 @@ if(!$_SESSION['payment_id']){
 
     <?php include_once('layouts/footer.php'); ?>
 </div>
-<?php //if(isset($_SESSION['payment_id'])){ unsetSessionData(); } ?>
+<?php if(isset($_SESSION['payment_id'])){ unsetSessionData(); } ?>

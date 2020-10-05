@@ -423,8 +423,6 @@ function unsetError()
 function unsetSessionData()
 {
   unset($_SESSION['data']);
-  unset($_SESSION['payment_id']);
-  unset($_SESSION['success']);
 }
 
 ?>

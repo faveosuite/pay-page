@@ -72,6 +72,7 @@ $data = [
     "key"               => $keyId,
     "name"              => 'Faveo & Ladybird Pay',
     "currency"          => 'INR',
+    "gateway"           => $_POST['gateway'],
     "prefill"=> [
         "contact"=> $_POST['phone'],
         "email"=> $_POST['billing_email'],
@@ -105,6 +106,7 @@ if ($displayCurrency !== 'INR')
     $data['display_amount']    = $_POST['amount'];
 
 }
+$_SESSION['data'] = $data;
 
 $json = json_encode($data);
 // die($json);

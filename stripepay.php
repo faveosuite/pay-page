@@ -22,6 +22,7 @@ $data = [
     "key"               => $publishKey,
     "name"              => 'Faveo & Ladybird Pay',
     "currency"          => $_POST['currency'],
+    "gateway"           => $_POST['gateway'],
     "prefill"=> [
         "contact"=> $_POST['phone'],
         "email"=> $_POST['billing_email'],
