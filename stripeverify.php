@@ -97,7 +97,7 @@ if(!$_SESSION['payment_id']){
     <div class="container">
         <?php
             echo ucwords("<h4> Thank you for your order. Your card has been charged and your transaction is successful. We will be processing your order soon.</h4>");
-            echo "<h4>Payment ID: <strong>{$_SESSION['payment_id']} </strong></h4>";
+            echo "<h4><strong>Payment ID:</strong> {$_SESSION['payment_id']} </h4>";
 
             }
 
