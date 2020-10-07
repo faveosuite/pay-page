@@ -58,7 +58,7 @@
                                 Karnataka – India</p>
                         </li>
                         <li>
-                            <p><i class="fa fa-phone"></i> <strong>Phone:</strong> +91 80 3075 2618</p>
+                            <p><i class="fa fa-phone"></i> <strong>Phone:</strong> +91 9986185986</p>
                         </li>
                         <li>
                             <p><i class="fa fa-envelope"></i> <strong>Email:</strong> <a
