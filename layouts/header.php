@@ -5,7 +5,7 @@
             <div class="header-row">
                 <div class="header-column">
                     <div class="header-logo">
-                        <a href="index.html">
+                        <a href="<?php echo $baseUrl; ?>">
                             <img alt="Logo" width="111" height="54" data-sticky-width="82" data-sticky-height="40"
                                 data-sticky-top="33" src="images/faveo1.png">
                         </a>
