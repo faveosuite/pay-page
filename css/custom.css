@@ -1,1 +1,4 @@
 /* Add here all your CSS customizations */
+ul.social-icons > li > a > i:hover {
+    color: #fff !important;
+}

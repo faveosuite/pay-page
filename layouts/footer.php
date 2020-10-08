@@ -2,7 +2,7 @@
     <div class="container">
         <div class="row">
 
-            <div class="col-md-3">
+            <!-- <div class="col-md-3">
                 <div class="newsletter">
                     <h4>Newsletter</h4>
                     <p>Keep up on our always evolving product features and technology. Enter your e-mail and
@@ -24,8 +24,8 @@
                         </div>
                     </form>
                 </div>
-            </div>
-            <div class="col-md-3">
+            </div> -->
+            <div class="col-md-4">
                 <h4>Latest Tweets</h4>
 
                 <div id="tweet" class="twitter">
@@ -67,7 +67,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-md-2">
+            <div class="col-md-4">
                 <h4>Follow Us</h4>
                 <ul class="social-icons">
                     <li class="social-icons-facebook"><a href="https://www.facebook.com/faveohelpdesk" target="_blank"
@@ -79,11 +79,13 @@
                 </ul>
             </div>
             <div class="col-md-2">
-                <a
+                <!-- <a
                     href="https://secure.comodo.com/ttb_searcher/trustlogo?v_querytype=W&v_shortname=CL1&v_search=https://www.faveohelpdesk.com/&x=6&y=5"><img
                         class="img-responsive" alt="SiteLock" title="SiteLock"
-                        src="images/comodo_secure_seal_113x59_transp.png" /></a>
-                <br />
+                        src="images/comodo_secure_seal_113x59_transp.png" /></a> -->
+                    <a href="https://secure.comodo.com/ttb_searcher/trustlogo?v_querytype=W&amp;v_shortname=SECDV&amp;v_search=https://www.faveohelpdesk.com/pricing/&amp;x=6&amp;y=5" target="_blank" rel="noopener noreferrer">
+                    <img src="https://sectigo.com/images/seals/sectigo_trust_seal_sm_2x.png" style="width:90px;"></a>
+                <br /><br />
                 <a href="https://monitor203.sucuri.net/m/verify/?r=ce48118f19b0feaecb9d46ac593fd041b2a8e31e15"><img
                         class="img-responsive" alt="SiteLock" title="SiteLock" src="images/index.gif" /></a>
             </div>
@@ -94,7 +96,7 @@
             <div class="row">
 
                 <div class="col-md-7">
-                    <p>Copyright © 2018. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a
+                    <p>Copyright © <?php echo date('Y'); ?>. Ladybird Web Solution Pvt Ltd. All Rights Reserved. Powered by <a
                             href="https://www.ladybirdweb.com" target="_blank"><img src="images/ladybird.png"
                                 alt="Ladybird" /></a></p>
                 </div>

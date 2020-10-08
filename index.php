@@ -50,8 +50,8 @@ require_once('helpers.php');
 
     <!-- Vendor CSS -->
     <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
-    <!--  <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
-        <link rel="stylesheet" href="vendor/simple-line-icons/css/simple-line-icons.min.css">
+    <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
+        <!-- <link rel="stylesheet" href="vendor/simple-line-icons/css/simple-line-icons.min.css">
         <link rel="stylesheet" href="vendor/owl.carousel/assets/owl.carousel.min.css">
         <link rel="stylesheet" href="vendor/owl.carousel/assets/owl.theme.default.min.css"> -->
     <!-- <link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.min.css"> -->
