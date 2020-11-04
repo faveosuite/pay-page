@@ -35,7 +35,6 @@ $email_from = "do_not_reply@faveohelpdesk.com";
 $email_subject = " Faveo New order";
 $email_message  = "<b>Order ID:</b> ".$order_id."<br/>";
 $email_message .= "<b>Amount:</b> ".$amount."<br/>";
-$email_message .= "<b>Exchange Rate:</b> ".$exchangeRate."<br/>";
 $email_message .= "<b>Currency:</b> ".$currency."<br/>";
 $email_message .= "<b>Name:</b> ".$billing_name."<br/>";
 $email_message .= "<b>Address:</b> ".$billing_address."<br/>";

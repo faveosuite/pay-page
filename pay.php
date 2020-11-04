@@ -32,7 +32,6 @@ $api = new Api($keyId, $keySecret);
     return $randomString;
 }
 if ($displayCurrency == 'INR'){
-   $exchangeRate= '';
 $orderData = [
     'receipt'         => 3456,
     'amount'          => $_POST['amount']*100, // 2000 rupees in paise
@@ -44,15 +43,12 @@ $orderData = [
 }
 else
 {
-    $url = "http://apilayer.net/api/live?access_key=1af85deb04dd0c538c06c5c005ef73cf";
-     $exchange = json_decode(file_get_contents($url));
-       $exchangeRate = $exchange->quotes->USDINR;
-     $displayAmount =$exchangeRate * $_POST['amount'] ;
+   
      $orderData = [
     'receipt'         => 3456,
-    'amount'          =>  round($displayAmount)*100, // 2000 rupees in paise
+    'amount'          =>  $_POST['amount']*100, // 2000 rupees in paise
 
-    'currency'        => 'INR',
+    'currency'        => 'USD',
     'payment_capture' => 0 // auto capture
 
 ];
@@ -61,7 +57,6 @@ else
 $razorpayOrder = $api->order->create($orderData);
 $razorpayOrderId = $razorpayOrder['id'];
 $_SESSION['razorpay_order_id'] = $razorpayOrderId;
-$displayAmount = $amount = $orderData['amount'];
 $checkout = 'manual';
 
 if (isset($_GET['checkout']) and in_array($_GET['checkout'], [ 'manual'], true))
@@ -89,7 +84,6 @@ $data = [
     "Zip"               => $_POST['billing_zip'],
     "Currency"          => $displayCurrency,
     "Amount Paid"       => $_POST['amount'],
-    "Exchange Rate"   =>  $exchangeRate,
     "merchant_order_id" => $merchant_orderid,
     ],
     "theme"             => [
@@ -100,12 +94,7 @@ $data = [
 
 // Display Currency For other countries
 
-if ($displayCurrency !== 'INR')
-{
-    $data['display_currency']  = 'USD';
-    $data['display_amount']    = $_POST['amount'];
 
-}
 $_SESSION['data'] = $data;
 
 $json = json_encode($data);
