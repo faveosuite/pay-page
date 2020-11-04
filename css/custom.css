@@ -1,1 +1,8 @@
 /* Add here all your CSS customizations */
+ul.social-icons > li > a > i:hover {
+    color: #fff !important;
+}
+
+.has-error > .flag-container > .selected-flag {
+    margin-top: -14px !important;
+}

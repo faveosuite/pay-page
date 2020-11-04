@@ -11,7 +11,8 @@
 // $baseUrl = "https://www.faveohelpdesk.com/pay";
 
 //  for local environment
-$baseUrl = "http://localhost/phpProjectsLadybird/pay-page/";
+// $baseUrl = "http://localhost/phpProjectsLadybird/pay-page/";
+$baseUrl = "/pay-page/";
 
 /**
  * Google recaptcha v2 site key for client side integration
